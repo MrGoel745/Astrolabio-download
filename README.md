@@ -1,6 +1,6 @@
 # Astrolabio
 
-Guida per le build di **Honkai: Star Rail**, per Windows. Legge i personaggi che hai davvero e ti dice cosa sistemare, quali squadre usare e se un pull ti serve.
+Guida per le build di **Honkai: Star Rail**, **Genshin Impact**, **Zenless Zone Zero**, **Wuthering Waves** e **Monster Hunter Wilds**, per Windows. Parte da quello che hai davvero e ti dice cosa sistemare.
 
 ![La schermata Equipaggio di Astrolabio](schermata.png)
 
@@ -12,11 +12,26 @@ Il programma non è firmato, quindi al primo avvio Windows può mostrare un avvi
 
 ## Cosa fa
 
-- **Equipaggio**: colleghi l'account HoYoverse e legge personaggi, Eidolon, Light Cones e Relics.
-- **Build**: dà un voto a ogni pezzo e ti dice da quale cominciare.
-- **Calcolatore di Relics**: trova la combinazione migliore fra quelle che possiedi.
+Nei giochi con i personaggi da collezionare:
+
+- **Personaggi**: per i giochi HoYoverse colleghi l'account e legge personaggi, armi ed equipaggiamento. Per Wuthering Waves legge chi hai ottenuto dalla cronologia Convene, e gli Echoes li scrivi tu.
+- **Meta**: una percentuale dice quanto ogni personaggio è forte oggi.
+- **Build**: mostra la build consigliata, dà un voto a ogni pezzo e ti dice da quale cominciare.
 - **Squadre**: propone le squadre che puoi fare con chi hai.
+
+Solo per Honkai: Star Rail, per ora:
+
+- **Calcolatore di Relics**: trova la combinazione migliore fra quelle che possiedi.
 - **Pull**: valuta i banner in base ai tuoi personaggi e calcola le probabilità.
+
+Per Monster Hunter Wilds:
+
+- **Set calcolati**: per ognuna delle 14 armi prova le combinazioni di armature, charm e gioielli adatte al tuo Hunter Rank, anche contro un mostro preciso o usando solo ciò che hai.
+- **Il tuo set**: gli dà un voto e ti dice quale pezzo cambiare per primo.
+- **Farmare**: gli eventi consigliati per Armor Spheres, gioielli, talismani, armi Artian e armature speciali, con le scadenze di quelli a tempo.
+- **Materiali**: da quale mostro si prende un materiale, come e con che probabilità, con una lista di quello che ti manca.
+
+In più, dalle Impostazioni puoi mettere un tuo sfondo semitrasparente, diverso per ogni gioco.
 
 ## I tuoi dati
 
@@ -24,4 +39,4 @@ L'accesso avviene sulla pagina ufficiale di HoYoLAB: Astrolabio non vede la pass
 
 ---
 
-Programma amatoriale, non legato a HoYoverse e non approvato da HoYoverse. Le illustrazioni dei personaggi sono di HoYoverse e si caricano dai suoi server. I voti sono stime, non danni calcolati.
+Programma amatoriale, non legato a HoYoverse, Kuro Games o Capcom e non approvato da loro. I dati di Monster Hunter Wilds vengono dal progetto [mhdb-wilds-data](https://github.com/LartTyler/mhdb-wilds-data) di LartTyler, con licenza GPL-3.0, e dal calendario eventi di Capcom. Le illustrazioni dei personaggi sono di HoYoverse e si caricano dai suoi server. I voti sono stime, non danni calcolati.
