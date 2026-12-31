@@ -26,6 +26,7 @@ Solo per Honkai: Star Rail, per ora:
 
 Per Monster Hunter Wilds:
 
+- **Lettura dal gioco**: con [REFramework](https://github.com/praydog/REFramework-nightly/releases) installato, un piccolo script legge il tuo equipaggiamento. Non modifica il gioco né il salvataggio. Senza, segni i pezzi a mano.
 - **Set calcolati**: per ognuna delle 14 armi prova le combinazioni di armature, charm e gioielli adatte al tuo Hunter Rank, anche contro un mostro preciso o usando solo ciò che hai.
 - **Il tuo set**: gli dà un voto e ti dice quale pezzo cambiare per primo.
 - **Farmare**: gli eventi consigliati per Armor Spheres, gioielli, talismani, armi Artian e armature speciali, con le scadenze di quelli a tempo.
