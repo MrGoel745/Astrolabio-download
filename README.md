@@ -33,7 +33,7 @@ Per Monster Hunter Wilds:
 - **Farmare**: gli eventi consigliati per Armor Spheres, gioielli, talismani, armi Artian e armature speciali, con le scadenze di quelli a tempo.
 - **Materiali**: da quale mostro si prende un materiale, come e con che probabilità, con una lista di quello che ti manca.
 
-In più, dalle Impostazioni puoi mettere un tuo sfondo semitrasparente, diverso per ogni gioco.
+Si apre su una home con le icone dei giochi e la loro illustrazione a tutto schermo. Dalle Impostazioni puoi mettere un tuo sfondo semitrasparente, diverso per ogni gioco.
 
 ## I tuoi dati
 
