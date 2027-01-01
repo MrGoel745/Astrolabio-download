@@ -27,7 +27,7 @@ Solo per Honkai: Star Rail, per ora:
 Per Monster Hunter Wilds:
 
 - **Lettura dal gioco**: con [REFramework](https://github.com/praydog/REFramework-nightly/releases) installato, un piccolo script legge il tuo equipaggiamento. Non modifica il gioco né il salvataggio. Senza, segni i pezzi a mano.
-- **Build più usate**: il catalogo delle armi diviso per tier e, per ogni arma, le build di Low Rank, HR 9-49, HR 50-99 e HR 100+ con le immagini di armature e gioielli. Arrivano da [mhwildsbuild.com](https://www.mhwildsbuild.com/builds) e si aggiornano da sole.
+- **Build più usate**: il catalogo delle armi diviso per tier e, per ogni arma, le build di Low Rank, HR 9-49, HR 50-99 e HR 100+ con le immagini di armature e gioielli. Per le armi Artian e Gogma Artian dice quali pezzi usare, con che elemento, bonus e Focus. Arrivano da [mhwildsbuild.com](https://www.mhwildsbuild.com/builds) e si aggiornano da sole.
 - **Armi**: immagine, nome nelle due lingue, strada nella fucina e da chi si prende ogni materiale. Le immagini arrivano da monsterhunter.fandom.com.
 - **Set calcolati**: per ognuna delle 14 armi prova le combinazioni di armature, charm e gioielli adatte al tuo Hunter Rank, anche contro un mostro preciso o usando solo ciò che hai.
 - **Il tuo set**: gli dà un voto e ti dice quale pezzo cambiare per primo.
