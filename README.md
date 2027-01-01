@@ -6,7 +6,7 @@ Guida per le build di **Honkai: Star Rail**, **Genshin Impact**, **Zenless Zone 
 
 ## Scaricarlo
 
-**[Scarica Astrolabio.exe](https://github.com/MrGoel745/Astrolabio-download/releases/latest/download/Astrolabio.exe)** e aprilo: non c'è niente da installare. Serve Microsoft Edge, già presente in Windows, oppure Google Chrome.
+**[Scarica Astrolabio.exe](https://github.com/MrGoel745/Astrolabio-download/releases/latest/download/Astrolabio.exe)** e aprilo: non c'è niente da installare. Si apre nella sua finestra, usando un componente già presente in Windows 10 e 11. Per leggere i dati da HoYoLAB serve anche Edge, Chrome o Brave.
 
 Il programma non è firmato, quindi al primo avvio Windows può mostrare un avviso. Gli aggiornamenti successivi arrivano dal pulsante **Aggiorna** nel programma.
 
